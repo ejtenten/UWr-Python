@@ -14,4 +14,4 @@ def koperta(n):
 
     print('*' * x)
 
-koperta(6)
+koperta(12)
